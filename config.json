@@ -1,9 +1,9 @@
 {
   "_說明": "其他學校要改成自己的版本，只要改這個檔。改完推上 GitHub 就會自動套用。",
   "school": {
-    "shortName": "石門國小",
-    "fullName": "桃園市龍潭區石門國民小學",
-    "team": "資訊組"
+    "shortName": "君毅中學",
+    "fullName": "苗栗縣君毅高級中學",
+    "team": "實習輔導處"
   },
   "thresholds": {
     "low": 50,
